@@ -158,5 +158,15 @@
   "pcr_oi": 54.86,
   "taiex": 38886.28,
   "foreign_stock": -107.07
+ },
+ "20261208": {
+  "foreign_tx_oi": -97085,
+  "trust_tx_oi": 96981,
+  "dealer_tx_oi": -1790,
+  "top10_net": 17404,
+  "retail_ratio": -12.05,
+  "pcr_oi": 50.57,
+  "taiex": 38976.81,
+  "foreign_stock": -249.46
  }
 }
