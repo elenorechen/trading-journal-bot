@@ -188,5 +188,15 @@
   "pcr_oi": 54.83,
   "taiex": 38880.12,
   "foreign_stock": -82.98
+ },
+ "20261211": {
+  "foreign_tx_oi": -96653,
+  "trust_tx_oi": 94735,
+  "dealer_tx_oi": 396,
+  "top10_net": 10185,
+  "retail_ratio": -9.94,
+  "pcr_oi": 55.75,
+  "taiex": 36814.39,
+  "foreign_stock": -501.88
  }
 }
